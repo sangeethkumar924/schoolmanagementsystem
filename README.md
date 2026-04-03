@@ -120,26 +120,5 @@ smart-classroom/
 * 🧑‍🎓 Student portal with personalized schedules.
 * 🌐 Multi-language support for chatbot.
 
----
 
-## 🤝 Contributing
 
-Contributions are welcome! Feel free to fork this repo and submit a pull request.
-
----
-
-## 📜 License
-
-This project is licensed under the **MIT License**.
-
----
-
-## 💡 Acknowledgements
-
-* MERN Stack community
-* GeminiAI / Dialogflow for chatbot inspiration
-* Constraint Satisfaction Problem (CSP) & Genetic Algorithms for timetable generation
-
----
-
-👉 Would you like me to also **add some sample screenshots / usage GIF placeholders** in the README so it looks more professional on GitHub?
