@@ -70,7 +70,7 @@ timetablesRouter.post("/generate", async (req, res) => {
     res.json(createdTimetable);
   } catch (error) {
     console.error("Error generating timetable:", error);
-    res.status(500).json({ error: "Failed to generate timetable" });
+    res.status(500).json({ error: error.message || "Failed to generate timetable" });
   }
 });
 
